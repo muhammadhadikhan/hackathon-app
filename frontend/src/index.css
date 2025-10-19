@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+/* HealthMate Dark Theme */
+:root {
+  --primary: #0EA5E9; /* Sky Blue Accent */
+  --primary-dark: #0369A1;
+  --secondary: #10B981; /* Healing Green */
+  --accent: #FBBF24; /* Warm Glow Yellow */
+  --background: #0D1117; /* Deep Night Background */
+  --surface: #1F2937; /* Card Background */
+  --text-primary: #F3F4F6; /* Light Text */
+  --text-secondary: #9CA3AF; /* Muted Text */
+  --border: #374151; /* Subtle Border */
+  --error: #EF4444;
+  --success: #22C55E;
+  --warning: #EAB308;
+}
+
+/* Global Font + Background */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  background-color: var(--background);
+  color: var(--text-primary);
+}
+
+/* Card / Section Styling */
+section, .card, .container {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 1rem;
+}
+
+/* Links */
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--secondary);
+}
+
+/* Inputs */
+input, select, textarea {
+  background-color: #111827;
+  border: 1px solid var(--border);
+  color: var(--text-primary);
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+}
+input:focus, select:focus, textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(14,165,233,0.3);
+}
+
+/* Buttons */
+button {
+  background-color: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+button:hover {
+  background-color: var(--primary-dark);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+/* Smooth Transitions */
+* {
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+/* Glass Effect Utility (Optional for Cards) */
+.glass {
+  background: rgba(31, 41, 55, 0.7);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Glow Accent for Primary Elements */
+.glow {
+  box-shadow: 0 0 15px rgba(14, 165, 233, 0.4);
+}
